@@ -43,7 +43,7 @@
     "@nestjs/common": "^11.1.17",
     "@nestjs/config": "^4.0.3",
     "@nestjs/core": "^11.1.6",
-    "@nestjs/graphql": "^13.2.4",
+    "@nestjs/graphql": "^13.4.2",
     "@nestjs/jwt": "^11.0.0",
     "@nestjs/platform-express": "^11.1.6",
     "@nestjs/schedule": "^6.0.0",
@@ -73,7 +73,7 @@
     "stripe": "^18.5.0",
     "typeorm": "^0.3.28",
     "typeorm-naming-strategies": "^4.1.0",
-    "ws": "^8.18.3"
+    "ws": "^8.20.1"
   },
   "devDependencies": {
     "@nestjs/cli": "^11.0.16",
